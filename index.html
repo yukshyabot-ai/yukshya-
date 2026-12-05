@@ -1821,7 +1821,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <div class="commands-header">
         <h3 class="serif">Complete <span class="italic">command reference</span></h3>
         <div class="meta-pills">
-          <span class="meta-pill">v2.2</span>
+          <span class="meta-pill">v2.3</span>
           <span class="meta-pill copper">50+ commands</span>
           <span class="meta-pill sage">free to read</span>
         </div>
@@ -1837,7 +1837,7 @@ html,body{max-width:100%;overflow-x:hidden}
           <div class="cmd-row"><span class="cmd-name mono">replace "<span class="arg">&lt;name&gt;</span>": <span class="arg">&lt;text&gt;</span></span><span class="cmd-desc">Overwrite a note completely</span></div>
           <div class="cmd-row"><span class="cmd-name mono">relabel <span class="arg">&lt;name&gt;</span> as link</span><span class="cmd-desc">Fix a note that is actually a URL</span></div>
           <div class="cmd-row"><span class="cmd-name mono">fix links</span><span class="cmd-desc">Promote all URL notes to Links</span></div>
-          <div class="cmd-row"><span class="cmd-name mono">force save <span class="arg">&lt;name&gt;</span></span><span class="cmd-desc">Save even if the AI is unsure</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">force save <span class="arg">&lt;name&gt;</span></span><span class="cmd-desc">Save YOUR certificate, marksheet, ID card or timetable</span></div>
           <div class="cmd-row"><span class="cmd-name mono">save <span class="arg">&lt;name&gt; &lt;page&gt;</span></span><span class="cmd-desc">Save one PDF page as its own file</span></div>
           <div class="cmd-row"><span class="cmd-name mono">save <span class="arg">&lt;name&gt; &lt;page&gt;</span> as <span class="arg">&lt;new&gt;</span></span><span class="cmd-desc">Page saved with your own name</span></div>
         </div>
@@ -1878,10 +1878,19 @@ html,body{max-width:100%;overflow-x:hidden}
 
         <div class="cmd-category ai">
           <h4 class="serif"><span class="cat-icon"><svg><use href="#i-bulb"/></svg></span> AI</h4>
-          <div class="cmd-row"><span class="cmd-name mono">explain <span class="arg">&lt;name&gt;</span></span><span class="cmd-desc">AI summarises your file</span></div>
-          <div class="cmd-row"><span class="cmd-name mono">ask <span class="arg">&lt;name&gt;: question</span></span><span class="cmd-desc">Answers from YOUR notes (RAG)</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">explain <span class="arg">&lt;name&gt;</span></span><span class="cmd-desc">AI teaches your whole file</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">ask <span class="arg">&lt;name&gt;: question</span></span><span class="cmd-desc">Full answer from YOUR notes</span></div>
           <div class="cmd-row"><span class="cmd-name mono">study <span class="arg">&lt;name&gt;: question</span></span><span class="cmd-desc">Videos &amp; websites on that topic</span></div>
           <div class="cmd-row"><span class="cmd-name mono">weak</span><span class="cmd-desc">Files you haven't revised lately</span></div>
+        </div>
+
+        <div class="cmd-category ai">
+          <h4 class="serif"><span class="cat-icon"><svg><use href="#i-bulb"/></svg></span> Chat about your file</h4>
+          <div class="cmd-row"><span class="cmd-name mono">&lt;any question&gt;</span><span class="cmd-desc">After explain/ask, just type — no command needed</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">more</span><span class="cmd-desc">Explain the last answer in more detail</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">simpler</span><span class="cmd-desc">Explain it in simpler words</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">wrong <span class="arg">[: note]</span></span><span class="cmd-desc">Re-check the last answer</span></div>
+          <div class="cmd-row"><span class="cmd-name mono">end</span><span class="cmd-desc">Close the chat</span></div>
         </div>
 
         <div class="cmd-category other">
@@ -1919,6 +1928,11 @@ html,body{max-width:100%;overflow-x:hidden}
       <p class="section-sub">Yukshya keeps getting better. Here's the latest batch of upgrades.</p>
     </div>
     <div class="how-grid">
+
+      <div class="how-card reveal">
+        <h4 class="serif">💬 Chat about your file</h4>
+        <p>After <em>ask</em> or <em>explain</em>, keep going — no command needed. Type the next question, <em>more</em> for extra detail, <em>simpler</em> for easier words, or <em>wrong</em> to make the AI re-check its answer against your file. Switch files any time; send <em>end</em> to close. Answers are longer now too — proper definitions, worked examples and exam-ready key points.</p>
+      </div>
 
       <div class="how-card reveal">
         <h4 class="serif">🔄 Convert any format</h4>
@@ -1961,8 +1975,8 @@ html,body{max-width:100%;overflow-x:hidden}
       </div>
 
       <div class="how-card reveal">
-        <h4 class="serif">🛡️ Stricter protection</h4>
-        <p>Yukshya now blocks selfies and photos of people — even if you type <em>force save</em>. The AI's verdict wins when it's confident, so random pictures never slip into your study library by accident.</p>
+        <h4 class="serif">🛡️ Only study material gets saved</h4>
+        <p>Yukshya checks <em>every page</em> of every photo, PDF, Word, PowerPoint, Excel and text file. Notes, textbooks, slides and question papers save normally. Newspapers, magazines, selfies, memes, chat screenshots, posters and bills are never saved — not even with <em>force save</em>. Your own certificates, marksheets, ID cards and timetables are kept only when you ask: <em>force save &lt;name&gt;</em>.</p>
       </div>
 
     </div>
@@ -2391,7 +2405,7 @@ html,body{max-width:100%;overflow-x:hidden}
       </div>
       <div class="faq-item reveal">
         <div class="faq-q">How does the AI work?<div class="faq-toggle">+</div></div>
-        <div class="faq-a"><div class="faq-a-inner">When you type "explain" or "ask", the AI reads YOUR specific file and generates responses based on what's actually in your notes — not random Google answers. Personalised to your study material.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">When you type <em>explain</em> or <em>ask</em>, the AI reads YOUR specific file and teaches from it — proper definitions, step-by-step explanations, worked examples and key points for exams. Standard textbook knowledge is added where your notes are thin, but file facts (names, dates, marks, numbers) stay honest to what's actually written. After the first answer, the chat stays open on that file for 60 minutes: type the next question directly, <em>more</em> for extra detail, <em>simpler</em> for easier words, or <em>wrong</em> to make the AI re-check its answer. Send <em>end</em> to close.</div></div>
       </div>
       <div class="faq-item reveal">
         <div class="faq-q">How do I pay?<div class="faq-toggle">+</div></div>
@@ -2831,7 +2845,7 @@ if (copyBtn) {
 save <name>                  — Name the file you just sent
 save <name> <page>           — Save one PDF page as its own file
 save <name> <page> as <new>  — Page saved with your own name
-force save <name>            — Save even if the AI is unsure
+force save <name>            — Save YOUR certificate, marksheet, ID card or timetable
 send <name>                  — Get a saved file back
 send <name> <page>           — One PDF page as an image
 send #1 #2 #3                — Send several files at once
